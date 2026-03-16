@@ -1,7 +1,5 @@
 # Moonlight Theme for OpenCode
 
--- 
-
 A moonlight theme for [OpenCode](https://opencode.ai/) based on [moonlight-vscode-theme](https://github.com/atomiks/moonlight-vscode-theme).
 
 ## Preview
